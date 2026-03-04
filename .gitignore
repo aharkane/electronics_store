@@ -1,0 +1,15 @@
+# Airflow
+logs/
+plugins/
+data/staging/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker
+postgres_data/
+
+# Environment
+.env
